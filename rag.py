@@ -44,18 +44,27 @@ def heuristic_rewrite(question: str) -> str:
     return cleaned if len(cleaned) >= 10 else question.strip()
 
 
+_FOLLOWUP_PATTERNS = re.compile(
+    r"(?:^(?:and|also|plus|what about|how about|why does (?:it|this|that)|how does (?:it|this|that)|"
+    r"compare (?:it|them|these|those)|tell me more|elaborate|give an example)\b|"
+    r"\b(?:it|its|they|their|them)\b|"
+    r"\b(?:this|that|these|those)\s+(?:paper|method|model|approach|technique|framework|result|metric|table|figure)s?\b)",
+    re.IGNORECASE,
+)
+
+
 def carry_context_query(question: str, history: list[dict]) -> str:
-    """Lightweight zero-key follow-up expansion when user refers back with pronouns."""
+    """Lightweight zero-key follow-up expansion only for genuine back-references."""
     if not history:
         return question
-    pronouns = {"it", "its", "they", "their", "them", "this", "that", "these", "those", "such"}
-    words = {w.lower() for w in re.findall(r"[A-Za-z]+", question)}
-    if not (words & pronouns) and len(question.split()) >= 7:
-        return question
+    q = question.strip()
+    is_short = len(q.split()) <= 5
+    if not is_short and not _FOLLOWUP_PATTERNS.search(q):
+        return q
     last_user = next((m["content"] for m in reversed(history) if m.get("role") == "user"), "")
     if not last_user:
-        return question
-    return f"{heuristic_rewrite(last_user)} {question}".strip()
+        return q
+    return f"{heuristic_rewrite(last_user)} {q}".strip()
 
 
 class RagPipeline:

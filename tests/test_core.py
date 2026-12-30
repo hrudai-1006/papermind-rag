@@ -13,7 +13,7 @@ from db import PaperStore, build_fts_query, create_database, extract_query_terms
 from eval import hit_at_k, mrr_at_k, ndcg_at_k, precision_at_k, recall_at_k
 from llm import extract_citations, split_sentences, validate_citations
 from pdf_ingest import _collapse_empty_columns, _rows_to_markdown, clean_cell
-from rag import heuristic_rewrite
+from rag import carry_context_query, heuristic_rewrite
 from retriever import rrf_fuse
 
 
@@ -128,6 +128,15 @@ def test_ir_metrics_math():
 
 def test_heuristic_rewrite_strips_leadins():
     assert heuristic_rewrite("How does LoRA reduce GPU memory during training?") == "LoRA reduce GPU memory during training"
+
+
+def test_carry_context_ignores_relative_that_but_expands_followups():
+    hist = [{"role": "user", "content": "How does LoRA reduce GPU memory usage during fine-tuning?"}]
+    standalone = "Compare retrieval-augmented generation methods that reduce hallucinations."
+    assert carry_context_query(standalone, hist) == standalone
+    assert "LoRA" in carry_context_query("How does it work on multi-GPU setups?", hist)
+    assert "LoRA" in carry_context_query("What about memory overhead for this method?", hist)
+    assert "LoRA" in carry_context_query("Any limitations?", hist)
 
 
 def test_fastapi_endpoints_with_mocked_pipeline(tmp_path: Path):
