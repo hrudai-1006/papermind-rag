@@ -1,0 +1,282 @@
+[
+  {
+    "question": "What is the best recipe for chocolate cake?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I fix a leaking kitchen faucet?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What are the symptoms of the common cold?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "Who won the 2022 FIFA World Cup?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I change a flat car tire on the highway?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What is the capital of Australia?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I bake crusty sourdough bread at home?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What is the population of Tokyo right now?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I train a golden retriever puppy to sit?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What is the fastest way to peel hard-boiled eggs?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How many grams of protein are in a large chicken breast?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What causes the northern lights in the Arctic sky?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I patch a small hole in drywall?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "Which Roman emperor built the Colosseum?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I care for a fiddle leaf fig houseplant?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What is the difference between espresso and cold brew coffee?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I tie a Windsor knot for a necktie?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What documents do I need to renew a US passport?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I clean cast iron cookware without rusting it?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What is the shelf life of unopened almond milk?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I calculate compound interest on a savings account?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What is the tallest mountain peak in South America?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I stop onions from making my eyes water when chopping?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "Which vitamin deficiency causes brittle fingernails?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I winterize an outdoor garden hose?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What is the rules difference between rugby union and rugby league?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I bleach yellowed cotton bedsheets safely?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What is the average gestation period for an elephant?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I make homemade pasta dough with only eggs and flour?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What is the best way to remove stubborn stickers from glass jars?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "Who composed the Four Seasons violin concertos?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I bleed air out of a hot water radiator?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What is the exchange rate between USD and EUR today?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I store fresh basil so it stays green longer?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "Which planet in our solar system has the shortest day?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What was OpenAI's annual recurring revenue reported in late 2025?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How much does an H100 GPU instance cost per hour on AWS right now?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "When will Anthropic release Claude 5 to the public?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How do I resolve a pip dependency conflict between numpy 2 and torch on macOS?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "What is the best Coursera course to learn transformer architecture from scratch?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How many employees currently work at Mistral AI in Paris?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "What is Meta's stock ticker symbol and current market cap?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How do I configure nginx reverse proxy timeouts for my FastAPI LLM endpoint?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "Should I do a PhD in machine learning or join a startup after undergrad?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "What is the API rate limit for Groq's free developer tier today?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How do I set up GitHub Actions secrets for my OpenAI API key?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "Which cloud provider offers the cheapest A100 spot instances in Europe?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "Can you review my resume bullet points for an AI engineer internship?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "Why does my VS Code Python interpreter not detect my .venv packages?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How many monthly active users does Perplexity AI currently have?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "What are the terms of service for commercial resale of Google Gemini API output?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How do I upgrade my NVIDIA driver from 535 to 550 on Debian 12?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "Where can I buy a used RTX 4090 graphics card under $1,200?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How do I format a BibTeX entry for a NeurIPS paper in Overleaf?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "Who won the Kaggle Titanic competition leaderboard yesterday?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "What is the latency of AWS Bedrock in the us-west-2 region right now?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How do I pass a machine learning system design interview at Google?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "What visa sponsorship does Scale AI offer for international ML engineers?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How do I fix a CORS error when calling a local Ollama server from React?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "Which desk chair is most comfortable for long deep learning coding sessions?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How much funding did xAI raise in its most recent Series C round?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How do I cancel my GitHub Copilot individual subscription billing?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "Can you generate a LinkedIn post announcing my new RAG project?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "What is the warranty period on a brand new NVIDIA Jetson Orin Nano?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How do I migrate my Pinecone billing plan from starter to serverless?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "What was Sam Altman's keynote schedule at the last OpenAI DevDay?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How do I resolve an SSL certificate error when downloading models from HuggingFace?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "What is the best mechanical keyboard for writing Python and PyTorch code?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How do I negotiate a signing bonus for an applied scientist offer?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "Does Apple allow third-party AI coding assistants inside Xcode Cloud?",
+    "kind": "hard_ai_ood"
+  }
+]

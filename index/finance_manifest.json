@@ -1,0 +1,44 @@
+{
+  "corpus_size": 929,
+  "documents": [
+    {
+      "file": "apple_fy24_q4_statements.pdf",
+      "chunks": 11,
+      "table": 7,
+      "figure": 0,
+      "prose": 4
+    },
+    {
+      "file": "fed_fsr_2024.pdf",
+      "chunks": 203,
+      "table": 4,
+      "figure": 65,
+      "prose": 134
+    },
+    {
+      "file": "fed_mpr_2025.pdf",
+      "chunks": 196,
+      "table": 6,
+      "figure": 21,
+      "prose": 169
+    },
+    {
+      "file": "nvidia_fy25_10k.pdf",
+      "chunks": 519,
+      "table": 73,
+      "figure": 0,
+      "prose": 446
+    }
+  ],
+  "chunk_types": {
+    "table": 90,
+    "figure": 86,
+    "prose": 753
+  },
+  "embed_model": "BAAI/bge-small-en-v1.5",
+  "embed_dim": 384,
+  "index_type": "flat",
+  "faiss_bytes": 1426989,
+  "db_bytes": 2428928,
+  "built_at_utc": "2026-12-30T12:56:46Z"
+}

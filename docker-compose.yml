@@ -1,0 +1,21 @@
+services:
+  papermind:
+    build: .
+    container_name: papermind-rag
+    ports:
+      - "8000:8000"
+    environment:
+      - GROQ_API_KEY=${GROQ_API_KEY:-}
+      - GROQ_MODEL=${GROQ_MODEL:-llama-3.1-8b-instant}
+      - HF_TOKEN=${HF_TOKEN:-}
+      - HF_MODEL=${HF_MODEL:-mistralai/Mistral-7B-Instruct-v0.3}
+      - OLLAMA_HOST=${OLLAMA_HOST:-}
+      - OLLAMA_MODEL=${OLLAMA_MODEL:-}
+    volumes:
+      - papermind_uploads:/app/data/uploads
+      - hf_cache:/home/appuser/.cache/huggingface
+    restart: unless-stopped
+
+volumes:
+  papermind_uploads:
+  hf_cache:

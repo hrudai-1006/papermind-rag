@@ -1,0 +1,36 @@
+{
+  "corpus_size": 30000,
+  "source": "obswork/arxiv-ai-ml-100k-papers/metadata.parquet",
+  "seed": 42,
+  "year_counts": {
+    "2022": 16,
+    "2023": 9013,
+    "2024": 11018,
+    "2025": 9953
+  },
+  "primary_categories": {
+    "cs.LG": 10724,
+    "cs.AI": 9026,
+    "cs.CV": 8413,
+    "stat.ML": 1837
+  },
+  "cs_cl_tagged": 5700,
+  "date_range": [
+    "2022-12-04",
+    "2025-09-25"
+  ],
+  "embed_model": "BAAI/bge-small-en-v1.5",
+  "embed_dim": 384,
+  "max_seq_length": 320,
+  "embed_time_s": 722.4,
+  "index_type": "sq8",
+  "index_build_s": 0.02,
+  "faiss_bytes": 11523153,
+  "fp32_raw_bytes": 46080000,
+  "compression_ratio": 4.0,
+  "db_bytes": 81907712,
+  "db_gz_bytes": 29614656,
+  "faiss_sha256": "8fa0c3036a542623b2e9da0fdcab74bf2106a47434daa361f025f5323473554a",
+  "db_sha256": "9942e1aef826ddaf459612a20564b5db01924071f387b200d2fcd0a7f41d28fd",
+  "built_at_utc": "2026-12-30T12:56:02Z"
+}

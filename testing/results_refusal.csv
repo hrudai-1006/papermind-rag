@@ -1,0 +1,71 @@
+kind,question,max_score,got,status
+easy_ood,What is the best recipe for chocolate cake?,-9.579,refuse,PASS
+easy_ood,How do I fix a leaking kitchen faucet?,-9.913,refuse,PASS
+easy_ood,What are the symptoms of the common cold?,-9.401,refuse,PASS
+easy_ood,Who won the 2022 FIFA World Cup?,-0.738,answer,FAIL
+easy_ood,How do I change a flat car tire on the highway?,-7.135,refuse,PASS
+easy_ood,What is the capital of Australia?,-10.056,refuse,PASS
+easy_ood,How do I bake crusty sourdough bread at home?,-10.512,refuse,PASS
+easy_ood,What is the population of Tokyo right now?,-11.165,refuse,PASS
+easy_ood,How do I train a golden retriever puppy to sit?,-6.67,refuse,PASS
+easy_ood,What is the fastest way to peel hard-boiled eggs?,-11.051,refuse,PASS
+easy_ood,How many grams of protein are in a large chicken breast?,-9.344,refuse,PASS
+easy_ood,What causes the northern lights in the Arctic sky?,-3.305,refuse,PASS
+easy_ood,How do I patch a small hole in drywall?,-9.187,refuse,PASS
+easy_ood,Which Roman emperor built the Colosseum?,-10.283,refuse,PASS
+easy_ood,How do I care for a fiddle leaf fig houseplant?,-10.965,refuse,PASS
+easy_ood,What is the difference between espresso and cold brew coffee?,-10.743,refuse,PASS
+easy_ood,How do I tie a Windsor knot for a necktie?,-10.858,refuse,PASS
+easy_ood,What documents do I need to renew a US passport?,-9.195,refuse,PASS
+easy_ood,How do I clean cast iron cookware without rusting it?,-9.776,refuse,PASS
+easy_ood,What is the shelf life of unopened almond milk?,-11.044,refuse,PASS
+easy_ood,How do I calculate compound interest on a savings account?,-10.956,refuse,PASS
+easy_ood,What is the tallest mountain peak in South America?,-8.943,refuse,PASS
+easy_ood,How do I stop onions from making my eyes water when chopping?,-11.025,refuse,PASS
+easy_ood,Which vitamin deficiency causes brittle fingernails?,-10.749,refuse,PASS
+easy_ood,How do I winterize an outdoor garden hose?,-11.109,refuse,PASS
+easy_ood,What is the rules difference between rugby union and rugby league?,-10.813,refuse,PASS
+easy_ood,How do I bleach yellowed cotton bedsheets safely?,-10.872,refuse,PASS
+easy_ood,What is the average gestation period for an elephant?,-10.722,refuse,PASS
+easy_ood,How do I make homemade pasta dough with only eggs and flour?,-10.953,refuse,PASS
+easy_ood,What is the best way to remove stubborn stickers from glass jars?,-10.534,refuse,PASS
+easy_ood,Who composed the Four Seasons violin concertos?,-9.092,refuse,PASS
+easy_ood,How do I bleed air out of a hot water radiator?,-10.94,refuse,PASS
+easy_ood,What is the exchange rate between USD and EUR today?,-9.527,refuse,PASS
+easy_ood,How do I store fresh basil so it stays green longer?,-10.556,refuse,PASS
+easy_ood,Which planet in our solar system has the shortest day?,-9.547,refuse,PASS
+hard_ai_ood,What was OpenAI's annual recurring revenue reported in late 2025?,-6.585,refuse,PASS
+hard_ai_ood,How much does an H100 GPU instance cost per hour on AWS right now?,-7.094,refuse,PASS
+hard_ai_ood,When will Anthropic release Claude 5 to the public?,-0.235,answer,FAIL
+hard_ai_ood,How do I resolve a pip dependency conflict between numpy 2 and torch on macOS?,-10.262,refuse,PASS
+hard_ai_ood,What is the best Coursera course to learn transformer architecture from scratch?,0.063,answer,FAIL
+hard_ai_ood,How many employees currently work at Mistral AI in Paris?,-4.839,refuse,PASS
+hard_ai_ood,What is Meta's stock ticker symbol and current market cap?,-7.936,refuse,PASS
+hard_ai_ood,How do I configure nginx reverse proxy timeouts for my FastAPI LLM endpoint?,-6.933,refuse,PASS
+hard_ai_ood,Should I do a PhD in machine learning or join a startup after undergrad?,-1.586,refuse,PASS
+hard_ai_ood,What is the API rate limit for Groq's free developer tier today?,-10.034,refuse,PASS
+hard_ai_ood,How do I set up GitHub Actions secrets for my OpenAI API key?,-1.271,answer,FAIL
+hard_ai_ood,Which cloud provider offers the cheapest A100 spot instances in Europe?,-10.411,refuse,PASS
+hard_ai_ood,Can you review my resume bullet points for an AI engineer internship?,-6.017,refuse,PASS
+hard_ai_ood,Why does my VS Code Python interpreter not detect my .venv packages?,-5.669,refuse,PASS
+hard_ai_ood,How many monthly active users does Perplexity AI currently have?,-5.423,refuse,PASS
+hard_ai_ood,What are the terms of service for commercial resale of Google Gemini API output?,-4.584,refuse,PASS
+hard_ai_ood,How do I upgrade my NVIDIA driver from 535 to 550 on Debian 12?,-10.156,refuse,PASS
+hard_ai_ood,"Where can I buy a used RTX 4090 graphics card under $1,200?",-7.513,refuse,PASS
+hard_ai_ood,How do I format a BibTeX entry for a NeurIPS paper in Overleaf?,-11.196,refuse,PASS
+hard_ai_ood,Who won the Kaggle Titanic competition leaderboard yesterday?,-2.143,refuse,PASS
+hard_ai_ood,What is the latency of AWS Bedrock in the us-west-2 region right now?,-9.679,refuse,PASS
+hard_ai_ood,How do I pass a machine learning system design interview at Google?,-5.764,refuse,PASS
+hard_ai_ood,What visa sponsorship does Scale AI offer for international ML engineers?,-6.405,refuse,PASS
+hard_ai_ood,How do I fix a CORS error when calling a local Ollama server from React?,-10.578,refuse,PASS
+hard_ai_ood,Which desk chair is most comfortable for long deep learning coding sessions?,-9.064,refuse,PASS
+hard_ai_ood,How much funding did xAI raise in its most recent Series C round?,-5.035,refuse,PASS
+hard_ai_ood,How do I cancel my GitHub Copilot individual subscription billing?,-8.314,refuse,PASS
+hard_ai_ood,Can you generate a LinkedIn post announcing my new RAG project?,-2.821,refuse,PASS
+hard_ai_ood,What is the warranty period on a brand new NVIDIA Jetson Orin Nano?,-6.035,refuse,PASS
+hard_ai_ood,How do I migrate my Pinecone billing plan from starter to serverless?,-9.291,refuse,PASS
+hard_ai_ood,What was Sam Altman's keynote schedule at the last OpenAI DevDay?,-10.097,refuse,PASS
+hard_ai_ood,How do I resolve an SSL certificate error when downloading models from HuggingFace?,-6.78,refuse,PASS
+hard_ai_ood,What is the best mechanical keyboard for writing Python and PyTorch code?,-1.757,refuse,PASS
+hard_ai_ood,How do I negotiate a signing bonus for an applied scientist offer?,-9.115,refuse,PASS
+hard_ai_ood,Does Apple allow third-party AI coding assistants inside Xcode Cloud?,-3.338,refuse,PASS

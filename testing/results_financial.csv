@@ -1,0 +1,25 @@
+id,doc,chunk_type,gold_pages,pre_rerank_rank,rank,rank_delta,context_precision,pre_rerank_ctx_recall,context_recall,pre_rerank_faithfulness,faithfulness,anchor_recall,answer_relevancy,latency_ms,pass,question
+FIN-01,apple_fy24_q4_statements,table,[1],1,1,0,1.0,1.0,1.0,1.0,1.0,1.0,0.7224,2598.8,True,"What were Apple's total net sales for Products and Services in the twelve months ended September 28, 2024?"
+FIN-02,apple_fy24_q4_statements,table,[1],1,1,0,0.75,1.0,1.0,1.0,1.0,1.0,0.7674,1544.3,True,How much did Apple spend on research and development and what was its diluted EPS for fiscal year 2024?
+FIN-03,apple_fy24_q4_statements,table,[2],1,1,0,0.75,1.0,1.0,1.0,1.0,1.0,0.8219,1712.5,True,"What were Apple's total assets and cash and cash equivalents as of September 28, 2024?"
+FIN-04,apple_fy24_q4_statements,table,[2],2,1,1,1.0,1.0,1.0,1.0,1.0,1.0,0.803,2008.7,True,"What were Apple's total liabilities and total shareholders' equity as of September 28, 2024 compared to September 30, 2023?"
+FIN-05,apple_fy24_q4_statements,table,[3],2,1,1,1.0,0.0221,0.0221,1.0,1.0,1.0,0.7581,1328.3,True,"How much cash did Apple generate from operating activities in the twelve months ended September 28, 2024?"
+FIN-06,apple_fy24_q4_statements,table,[3],1,4,-3,0.25,1.0,1.0,0.5133,0.0505,1.0,0.7164,3097.0,True,How much did Apple spend on repurchases of common stock and dividend payments during fiscal year 2024?
+FIN-07,nvidia_fy25_10k,table,"[38, 52]",2,1,1,1.0,0.0038,0.0038,1.0,1.0,0.0,0.828,2056.2,False,What was NVIDIA's total revenue and gross profit for fiscal year 2025 compared to fiscal year 2024?
+FIN-08,nvidia_fy25_10k,table,"[38, 52, 65]",1,1,0,0.8042,1.0,1.0,1.0,1.0,1.0,0.8684,2239.8,True,What was NVIDIA's net income and diluted net income per share in FY2025?
+FIN-09,nvidia_fy25_10k,table,[80],,,,0.0,0.001,0.0028,1.0,1.0,0.0,0.8686,1310.3,False,Break down NVIDIA's FY2025 Data Center revenue between Compute and Networking.
+FIN-10,nvidia_fy25_10k,table,[79],1,1,0,1.0,0.003,0.003,1.0,1.0,1.0,0.8729,1310.2,True,"How much FY2025 revenue did NVIDIA record from customer billing locations in the United States, Singapore, Taiwan, and China?"
+FIN-11,nvidia_fy25_10k,table,[54],1,1,0,1.0,1.0,1.0,1.0,0.7011,1.0,0.8548,2062.1,True,"What were NVIDIA's total assets, total liabilities, and total shareholders' equity as of January 26, 2025?"
+FIN-12,nvidia_fy25_10k,table,"[43, 56]",5,2,3,0.5833,0.0022,0.0022,1.0,1.0,1.0,0.8607,1872.7,True,What was NVIDIA's net cash provided by operating activities in fiscal year 2025 versus 2024?
+FIN-13,nvidia_fy25_10k,prose,[6],1,1,0,1.0,0.0011,0.0034,1.0,1.0,1.0,0.8777,990.8,True,How does NVIDIA describe its Blackwell architecture and data center platform expansion?
+FIN-14,fed_mpr_2025,prose,"[11, 15]",1,1,0,0.8667,0.0058,0.022,1.0,1.0,1.0,0.8015,1683.3,True,What was the 12-month change in PCE inflation in April 2025 according to the June 2025 Monetary Policy Report?
+FIN-15,fed_mpr_2025,prose,"[11, 20]",2,1,1,1.0,0.0004,0.0006,1.0,1.0,1.0,0.8336,1742.8,True,What was the U.S. unemployment rate in May 2025 and how did the Fed describe labor market balance?
+FIN-16,fed_mpr_2025,table,[57],2,1,1,0.8333,0.0221,1.0,1.0,1.0,1.0,0.806,2157.9,True,"In the June 2025 FOMC economic projections table, what are the median projections for real GDP growth and PCE inflation in 2025 and 2026?"
+FIN-17,fed_mpr_2025,table,[57],,5,,0.2,0.275,0.275,0.8106,1.0,1.0,0.7907,2880.7,True,"What median federal funds rate path did FOMC participants project for 2025, 2026, 2027, and the longer run in June 2025?"
+FIN-18,fed_mpr_2025,figure,[16],1,1,0,0.95,1.0,1.0,1.0,1.0,1.0,0.841,1281.4,True,Which figure in the June 2025 Monetary Policy Report tracks weekly spot and futures prices for Brent crude oil?
+FIN-19,fed_mpr_2025,figure,[60],1,1,0,1.0,1.0,1.0,1.0,1.0,1.0,0.8261,1699.5,True,Which chart shows FOMC participants' dot-plot assessments of the appropriate target range midpoint for the federal funds rate?
+FIN-20,fed_fsr_2024,table,[14],1,1,0,1.0,1.0,1.0,1.0,1.0,1.0,0.8214,2011.5,True,"According to Table 1.1 of the November 2024 Financial Stability Report, how large were U.S. equities, residential real estate, and Treasury securities markets?"
+FIN-21,fed_fsr_2024,table,[24],1,1,0,1.0,1.0,1.0,1.0,1.0,1.0,0.8432,1713.2,True,"In Table 2.1 of the Financial Stability Report, what was total private nonfinancial credit and total nonfinancial business credit outstanding?"
+FIN-22,fed_fsr_2024,prose,[13],3,1,2,1.0,0.0056,0.0056,0.78,1.0,1.0,0.8044,1736.4,True,What trading strategy did the November 2024 Financial Stability Report say contributed to the August market volatility spike?
+FIN-23,fed_fsr_2024,figure,[14],1,1,0,1.0,1.0,1.0,1.0,1.0,1.0,0.7726,711.4,True,Which figure in the Financial Stability Report plots 2-year and 10-year nominal Treasury yields from 1999 to 2024?
+FIN-24,fed_fsr_2024,figure,"[19, 20]",1,1,0,1.0,1.0,1.0,1.0,1.0,1.0,0.8515,1106.5,True,Which figures in the Financial Stability Report track inflation-adjusted commercial real estate prices and bank lending standards for CRE loans?

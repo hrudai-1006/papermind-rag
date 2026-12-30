@@ -1,0 +1,662 @@
+[
+  {
+    "question": "How does SELF-DISCOVER improve the performance of LLMs on challenging reasoning tasks?",
+    "gold_arxiv_ids": [
+      "2402.03620"
+    ],
+    "bucket": "cs.CL",
+    "primary_category": "cs.AI",
+    "year": 2024,
+    "title_overlap": 0.273,
+    "abstract_overlap": 0.636
+  },
+  {
+    "question": "How does GeneAgent enhance the accuracy and reliability of gene set knowledge discovery using large language models?",
+    "gold_arxiv_ids": [
+      "2405.16205"
+    ],
+    "bucket": "cs.CL",
+    "primary_category": "cs.AI",
+    "year": 2024,
+    "title_overlap": 0.438,
+    "abstract_overlap": 0.688
+  },
+  {
+    "question": "How does the performance of large vision-language models (LVLMs) on cross-lingual text-rich visual inputs compare to their performance on text-only inputs?",
+    "gold_arxiv_ids": [
+      "2412.17787"
+    ],
+    "bucket": "cs.CL",
+    "primary_category": "cs.CV",
+    "year": 2024,
+    "title_overlap": 0.278,
+    "abstract_overlap": 0.778
+  },
+  {
+    "question": "How does the emerging field of large language models contribute to solving the challenges faced by online education platforms in providing personalized education?",
+    "gold_arxiv_ids": [
+      "2401.08664"
+    ],
+    "bucket": "cs.CL",
+    "primary_category": "cs.AI",
+    "year": 2023,
+    "title_overlap": 0.294,
+    "abstract_overlap": 0.588
+  },
+  {
+    "question": "How does training a model to recognize verb concepts using 2D images compare to its performance with 3D trajectories?",
+    "gold_arxiv_ids": [
+      "2303.12737"
+    ],
+    "bucket": "cs.CL",
+    "primary_category": "cs.CV",
+    "year": 2023,
+    "title_overlap": 0.071,
+    "abstract_overlap": 0.286
+  },
+  {
+    "question": "How does the All-Angles Benchmark evaluate the challenges faced by Multi-View Understanding models in multi-view scene reasoning?",
+    "gold_arxiv_ids": [
+      "2504.15280"
+    ],
+    "bucket": "cs.CL",
+    "primary_category": "cs.CV",
+    "year": 2025,
+    "title_overlap": 0.2,
+    "abstract_overlap": 0.8
+  },
+  {
+    "question": "Can an agent's mastery over capabilities be enhanced through feedback alignment?",
+    "gold_arxiv_ids": [
+      "2411.16905"
+    ],
+    "bucket": "cs.CL",
+    "primary_category": "cs.AI",
+    "year": 2024,
+    "title_overlap": 0.0,
+    "abstract_overlap": 0.333
+  },
+  {
+    "question": "How does process supervision compare to outcome supervision in training models to solve problems on the challenging MATH dataset?",
+    "gold_arxiv_ids": [
+      "2305.20050"
+    ],
+    "bucket": "cs.CL",
+    "primary_category": "cs.LG",
+    "year": 2023,
+    "title_overlap": 0.0,
+    "abstract_overlap": 0.857
+  },
+  {
+    "question": "How can large language models be leveraged to discover new automated TN-SS algorithms?",
+    "gold_arxiv_ids": [
+      "2402.02456"
+    ],
+    "bucket": "cs.CL",
+    "primary_category": "cs.LG",
+    "year": 2024,
+    "title_overlap": 0.4,
+    "abstract_overlap": 0.7
+  },
+  {
+    "question": "How does the Food-500 Cap dataset contribute to understanding the limitations of popular vision-language models in the context of food domain applications?",
+    "gold_arxiv_ids": [
+      "2308.03151"
+    ],
+    "bucket": "cs.CL",
+    "primary_category": "cs.CV",
+    "year": 2023,
+    "title_overlap": 0.353,
+    "abstract_overlap": 0.706
+  },
+  {
+    "question": "How does S3Editor address the limitations of existing methods in face attribute editing?",
+    "gold_arxiv_ids": [
+      "2404.08111"
+    ],
+    "bucket": "cs.CL",
+    "primary_category": "cs.CV",
+    "year": 2024,
+    "title_overlap": 0.273,
+    "abstract_overlap": 0.636
+  },
+  {
+    "question": "How does RocketScience evaluate the performance of spatial relation understanding in VLM benchmarks?",
+    "gold_arxiv_ids": [
+      "2509.02175"
+    ],
+    "bucket": "cs.CL",
+    "primary_category": "cs.CV",
+    "year": 2025,
+    "title_overlap": 0.182,
+    "abstract_overlap": 0.636
+  },
+  {
+    "question": "How does NutriGen utilize large language models to create personalized meal plans that are adaptable, consider real-world constraints, and facilitate sustainable and scalable dietary recommendations?",
+    "gold_arxiv_ids": [
+      "2502.20601"
+    ],
+    "bucket": "cs.CL",
+    "primary_category": "cs.AI",
+    "year": 2025,
+    "title_overlap": 0.333,
+    "abstract_overlap": 0.708
+  },
+  {
+    "question": "How does LatteCLIP improve the performance of large-scale vision-language pre-trained models by generating descriptive text instead of human annotations?",
+    "gold_arxiv_ids": [
+      "2410.08211"
+    ],
+    "bucket": "cs.CL",
+    "primary_category": "cs.CV",
+    "year": 2024,
+    "title_overlap": 0.053,
+    "abstract_overlap": 0.632
+  },
+  {
+    "question": "How does the introduction of a visual context enhance the performance of a conversational model in OK-VQA tasks?",
+    "gold_arxiv_ids": [
+      "2506.09953"
+    ],
+    "bucket": "cs.CL",
+    "primary_category": "cs.CV",
+    "year": 2025,
+    "title_overlap": 0.083,
+    "abstract_overlap": 0.5
+  },
+  {
+    "question": "How does the use of ChatGPT-3 affect essay writing performance between students who employed it versus those who did not?",
+    "gold_arxiv_ids": [
+      "2302.04536"
+    ],
+    "bucket": "cs.AI",
+    "primary_category": "cs.AI",
+    "year": 2023,
+    "title_overlap": 0.118,
+    "abstract_overlap": 0.353
+  },
+  {
+    "question": "How does DLV2's incremental reasoning mechanism adapt to evolving application requirements?",
+    "gold_arxiv_ids": [
+      "2412.17143"
+    ],
+    "bucket": "cs.AI",
+    "primary_category": "cs.AI",
+    "year": 2024,
+    "title_overlap": 0.3,
+    "abstract_overlap": 0.3
+  },
+  {
+    "question": "What emerging research themes and topics are likely to shape the Semantic Web in the next two decades?",
+    "gold_arxiv_ids": [
+      "2309.13939"
+    ],
+    "bucket": "cs.AI",
+    "primary_category": "cs.AI",
+    "year": 2023,
+    "title_overlap": 0.4,
+    "abstract_overlap": 0.667
+  },
+  {
+    "question": "Can AI-powered educational tools like ChatGPT effectively assist students and teachers in solving programming tasks?",
+    "gold_arxiv_ids": [
+      "2312.01109"
+    ],
+    "bucket": "cs.AI",
+    "primary_category": "cs.AI",
+    "year": 2023,
+    "title_overlap": 0.286,
+    "abstract_overlap": 0.714
+  },
+  {
+    "question": "How can generative AI be used to automate the transcription of patient-clinician interactions, thereby reducing the workload on healthcare professionals while improving the accuracy and completeness of clinical documentation?",
+    "gold_arxiv_ids": [
+      "2405.18346"
+    ],
+    "bucket": "cs.AI",
+    "primary_category": "cs.AI",
+    "year": 2024,
+    "title_overlap": 0.182,
+    "abstract_overlap": 0.455
+  },
+  {
+    "question": "How does the study of open-endedness relate to computational creativity and artificial life?",
+    "gold_arxiv_ids": [
+      "2405.18016"
+    ],
+    "bucket": "cs.AI",
+    "primary_category": "cs.AI",
+    "year": 2024,
+    "title_overlap": 0.333,
+    "abstract_overlap": 0.667
+  },
+  {
+    "question": "How does incorporating residual networks improve the performance of a deep reinforcement learning model for the card game Doudizhu?",
+    "gold_arxiv_ids": [
+      "2403.14102"
+    ],
+    "bucket": "cs.AI",
+    "primary_category": "cs.AI",
+    "year": 2024,
+    "title_overlap": 0.125,
+    "abstract_overlap": 0.688
+  },
+  {
+    "question": "How does Addressed Delay-Based Destroy-and-Repair Enhance with Success-Based Self-Learning improve the performance of Multi-Agent Path Finding (MAPF-LNS) compared to traditional methods?",
+    "gold_arxiv_ids": [
+      "2408.02960"
+    ],
+    "bucket": "cs.AI",
+    "primary_category": "cs.AI",
+    "year": 2024,
+    "title_overlap": 0.28,
+    "abstract_overlap": 0.76
+  },
+  {
+    "question": "How does the current state of deepfake detection methods compare to existing techniques?",
+    "gold_arxiv_ids": [
+      "2308.05563"
+    ],
+    "bucket": "cs.AI",
+    "primary_category": "cs.AI",
+    "year": 2023,
+    "title_overlap": 0.273,
+    "abstract_overlap": 0.455
+  },
+  {
+    "question": "How does Task Centric Instruction Augmentation improve the diversity and alignment of instruction data for large language models?",
+    "gold_arxiv_ids": [
+      "2508.20374"
+    ],
+    "bucket": "cs.AI",
+    "primary_category": "cs.AI",
+    "year": 2025,
+    "title_overlap": 0.312,
+    "abstract_overlap": 0.812
+  },
+  {
+    "question": "How does HeLoFusion improve the ability of autonomous driving systems to predict trajectories by capturing the rich interplay between different types of agents?",
+    "gold_arxiv_ids": [
+      "2509.11719"
+    ],
+    "bucket": "cs.AI",
+    "primary_category": "cs.AI",
+    "year": 2025,
+    "title_overlap": 0.056,
+    "abstract_overlap": 0.278
+  },
+  {
+    "question": "How does CellAgent automate the process of analyzing single-cell RNA sequencing data, including its adaptation to the biological context and the use of a hierarchical decision-making system?",
+    "gold_arxiv_ids": [
+      "2407.09811"
+    ],
+    "bucket": "cs.AI",
+    "primary_category": "cs.AI",
+    "year": 2024,
+    "title_overlap": 0.174,
+    "abstract_overlap": 0.522
+  },
+  {
+    "question": "How can computational models of learning be used to improve instructional design by enabling more efficient experimentation and generating accurate predictions of student behavior?",
+    "gold_arxiv_ids": [
+      "2408.13684"
+    ],
+    "bucket": "cs.AI",
+    "primary_category": "cs.AI",
+    "year": 2024,
+    "title_overlap": 0.158,
+    "abstract_overlap": 0.421
+  },
+  {
+    "question": "How does SIA improve the efficiency of multi-turn response selection in retrieval-based dialogue systems?",
+    "gold_arxiv_ids": [
+      "2303.06605"
+    ],
+    "bucket": "cs.AI",
+    "primary_category": "cs.AI",
+    "year": 2023,
+    "title_overlap": 0.286,
+    "abstract_overlap": 0.714
+  },
+  {
+    "question": "Can isolated execution capabilities improve the performance of large language models beyond their initial limits?",
+    "gold_arxiv_ids": [
+      "2509.09677"
+    ],
+    "bucket": "cs.AI",
+    "primary_category": "cs.AI",
+    "year": 2025,
+    "title_overlap": 0.143,
+    "abstract_overlap": 0.5
+  },
+  {
+    "question": "How does the adaptive-feedback-alignment algorithm improve the performance of forward-only neural network training compared to traditional methods?",
+    "gold_arxiv_ids": [
+      "2302.05440"
+    ],
+    "bucket": "cs.LG",
+    "primary_category": "cs.LG",
+    "year": 2023,
+    "title_overlap": 0.118,
+    "abstract_overlap": 0.529
+  },
+  {
+    "question": "How does DL-LIME improve the fidelity and task performance of LIME in radar resource management?",
+    "gold_arxiv_ids": [
+      "2506.20916"
+    ],
+    "bucket": "cs.LG",
+    "primary_category": "cs.LG",
+    "year": 2025,
+    "title_overlap": 0.333,
+    "abstract_overlap": 0.75
+  },
+  {
+    "question": "How does MultiCast improve the prediction accuracy of multivariate time series using large language models?",
+    "gold_arxiv_ids": [
+      "2405.14748"
+    ],
+    "bucket": "cs.LG",
+    "primary_category": "cs.LG",
+    "year": 2024,
+    "title_overlap": 0.357,
+    "abstract_overlap": 0.571
+  },
+  {
+    "question": "How does the novel pipeline PRRO improve the utility of synthetic data in tabular data synthesis for supervised learning?",
+    "gold_arxiv_ids": [
+      "2507.10088"
+    ],
+    "bucket": "cs.LG",
+    "primary_category": "cs.LG",
+    "year": 2025,
+    "title_overlap": 0.267,
+    "abstract_overlap": 0.8
+  },
+  {
+    "question": "Can an algorithm with $\\widetilde{O}(\\sqrt{\\alpha T})$ regret be achieved in the context of contextual bandit with graphical feedback?",
+    "gold_arxiv_ids": [
+      "2502.04678"
+    ],
+    "bucket": "cs.LG",
+    "primary_category": "cs.LG",
+    "year": 2025,
+    "title_overlap": 0.286,
+    "abstract_overlap": 0.857
+  },
+  {
+    "question": "How does the performance of deep learning models differ when evaluated on the CESNET-TimeSeries24 dataset compared to other datasets?",
+    "gold_arxiv_ids": [
+      "2503.17410"
+    ],
+    "bucket": "cs.LG",
+    "primary_category": "cs.LG",
+    "year": 2025,
+    "title_overlap": 0.188,
+    "abstract_overlap": 0.438
+  },
+  {
+    "question": "How does the Forward-Forward Algorithm improve the efficiency of training neural networks on optics-based platforms?",
+    "gold_arxiv_ids": [
+      "2305.19170"
+    ],
+    "bucket": "cs.LG",
+    "primary_category": "cs.LG",
+    "year": 2023,
+    "title_overlap": 0.231,
+    "abstract_overlap": 0.769
+  },
+  {
+    "question": "How does federated foundation modeling enhance AI's ability to handle complex computations and privacy concerns?",
+    "gold_arxiv_ids": [
+      "2404.15381"
+    ],
+    "bucket": "cs.LG",
+    "primary_category": "cs.LG",
+    "year": 2024,
+    "title_overlap": 0.231,
+    "abstract_overlap": 0.462
+  },
+  {
+    "question": "How does Eclipse address the issue of recovering private edge information from a trained Graph Neural Network (GNN) model?",
+    "gold_arxiv_ids": [
+      "2403.10995"
+    ],
+    "bucket": "cs.LG",
+    "primary_category": "cs.LG",
+    "year": 2024,
+    "title_overlap": 0.235,
+    "abstract_overlap": 0.647
+  },
+  {
+    "question": "How does the introduction of Recurrent Trace Units improve the performance of RNNs in online reinforcement learning compared to traditional Linear Recurrent Architectures?",
+    "gold_arxiv_ids": [
+      "2409.01449"
+    ],
+    "bucket": "cs.LG",
+    "primary_category": "cs.LG",
+    "year": 2024,
+    "title_overlap": 0.294,
+    "abstract_overlap": 0.588
+  },
+  {
+    "question": "How does MIONet's ability to approximate mappings with multiple inputs in metric spaces enable its application to learning the solution operators of PDEs on varying domains?",
+    "gold_arxiv_ids": [
+      "2402.15097"
+    ],
+    "bucket": "cs.LG",
+    "primary_category": "cs.LG",
+    "year": 2024,
+    "title_overlap": 0.333,
+    "abstract_overlap": 0.667
+  },
+  {
+    "question": "How can incorporating sensitivity information during the pruning process improve the accuracy of surrogate models used for complex phenomena?",
+    "gold_arxiv_ids": [
+      "2312.03510"
+    ],
+    "bucket": "cs.LG",
+    "primary_category": "cs.LG",
+    "year": 2023,
+    "title_overlap": 0.059,
+    "abstract_overlap": 0.588
+  },
+  {
+    "question": "How does the introduction of the $f$-divergence loss enhance the performance of weak-to-strong generalization in machine learning tasks?",
+    "gold_arxiv_ids": [
+      "2506.03109"
+    ],
+    "bucket": "cs.LG",
+    "primary_category": "cs.LG",
+    "year": 2025,
+    "title_overlap": 0.286,
+    "abstract_overlap": 0.643
+  },
+  {
+    "question": "How does the connection between generative outputs and an oracle classification task enable randomized smoothing for generative models?",
+    "gold_arxiv_ids": [
+      "2509.16088"
+    ],
+    "bucket": "cs.LG",
+    "primary_category": "cs.LG",
+    "year": 2025,
+    "title_overlap": 0.188,
+    "abstract_overlap": 0.688
+  },
+  {
+    "question": "How does incorporating diverse models into weight space learning affect the performance and generalization capabilities of zero-shot knowledge transfer?",
+    "gold_arxiv_ids": [
+      "2504.10141"
+    ],
+    "bucket": "cs.LG",
+    "primary_category": "cs.LG",
+    "year": 2025,
+    "title_overlap": 0.263,
+    "abstract_overlap": 0.632
+  },
+  {
+    "question": "How does AnoFPDM improve the performance of weakly-supervised anomaly segmentation by leveraging the unguided forward process instead of pixel-level labels?",
+    "gold_arxiv_ids": [
+      "2404.15683"
+    ],
+    "bucket": "cs.CV",
+    "primary_category": "cs.CV",
+    "year": 2024,
+    "title_overlap": 0.278,
+    "abstract_overlap": 0.778
+  },
+  {
+    "question": "How does the Deep Equilibrium Canonicalizer (DEC) enhance the local scale equivariance of a model in computer vision?",
+    "gold_arxiv_ids": [
+      "2508.14187"
+    ],
+    "bucket": "cs.CV",
+    "primary_category": "cs.CV",
+    "year": 2025,
+    "title_overlap": 0.429,
+    "abstract_overlap": 0.786
+  },
+  {
+    "question": "How does the HQ-OV3D framework improve the geometric quality of initial 3D proposals compared to existing methods?",
+    "gold_arxiv_ids": [
+      "2508.10935"
+    ],
+    "bucket": "cs.CV",
+    "primary_category": "cs.CV",
+    "year": 2025,
+    "title_overlap": 0.231,
+    "abstract_overlap": 0.769
+  },
+  {
+    "question": "How does the fine-tuned YOLO model improve the accuracy of detecting cow stalls in the CowStallNumbers dataset?",
+    "gold_arxiv_ids": [
+      "2401.03340"
+    ],
+    "bucket": "cs.CV",
+    "primary_category": "cs.CV",
+    "year": 2023,
+    "title_overlap": 0.143,
+    "abstract_overlap": 0.571
+  },
+  {
+    "question": "How does the introduction of MosAIG, a multi-agent framework, enhance the performance of LLMs in generating multicultural images compared to simple, no-agent models?",
+    "gold_arxiv_ids": [
+      "2502.15972"
+    ],
+    "bucket": "cs.CV",
+    "primary_category": "cs.CV",
+    "year": 2025,
+    "title_overlap": 0.235,
+    "abstract_overlap": 0.647
+  },
+  {
+    "question": "How does HOLMES, a novel technique for semantic analysis in computer vision, utilize ontologies, web scraping, and transfer learning to create meronym-based detectors for image classification models?",
+    "gold_arxiv_ids": [
+      "2403.08536"
+    ],
+    "bucket": "cs.CV",
+    "primary_category": "cs.CV",
+    "year": 2024,
+    "title_overlap": 0.25,
+    "abstract_overlap": 0.708
+  },
+  {
+    "question": "How does the Task Progressive Curriculum Learning (TPCL) enhance the performance of Visual Question Answering models in challenging out-of-distribution scenarios?",
+    "gold_arxiv_ids": [
+      "2411.17292"
+    ],
+    "bucket": "cs.CV",
+    "primary_category": "cs.CV",
+    "year": 2024,
+    "title_overlap": 0.35,
+    "abstract_overlap": 0.7
+  },
+  {
+    "question": "How does modifying working memory algorithms affect the performance of affinity-based VOS models on inconsistent views?",
+    "gold_arxiv_ids": [
+      "2410.22451"
+    ],
+    "bucket": "cs.CV",
+    "primary_category": "cs.CV",
+    "year": 2024,
+    "title_overlap": 0.133,
+    "abstract_overlap": 0.733
+  },
+  {
+    "question": "How does the article propose to design and customize a successful HSI segmentation lightweight Fully Convolutional Network (FCN) for low-cost System-On-Module (SOM) platforms?",
+    "gold_arxiv_ids": [
+      "2411.17543"
+    ],
+    "bucket": "cs.CV",
+    "primary_category": "cs.CV",
+    "year": 2024,
+    "title_overlap": 0.0,
+    "abstract_overlap": 0.739
+  },
+  {
+    "question": "How does UniBrain improve the scalability and effectiveness of pre-trained models for brain MRI diagnosis?",
+    "gold_arxiv_ids": [
+      "2309.06828"
+    ],
+    "bucket": "cs.CV",
+    "primary_category": "cs.CV",
+    "year": 2023,
+    "title_overlap": 0.333,
+    "abstract_overlap": 0.533
+  },
+  {
+    "question": "How does the current landscape of active learning methods differ from those of semi-supervised and self-supervised learning paradigms?",
+    "gold_arxiv_ids": [
+      "2301.10625"
+    ],
+    "bucket": "cs.CV",
+    "primary_category": "cs.CV",
+    "year": 2023,
+    "title_overlap": 0.188,
+    "abstract_overlap": 0.812
+  },
+  {
+    "question": "How does NeuReg address the challenges of handling diverse 3D brain volumes using neuro-inspired architectures?",
+    "gold_arxiv_ids": [
+      "2411.06315"
+    ],
+    "bucket": "cs.CV",
+    "primary_category": "cs.CV",
+    "year": 2024,
+    "title_overlap": 0.071,
+    "abstract_overlap": 0.429
+  },
+  {
+    "question": "How does our multi-stage pipeline address the challenge of obtaining sufficient high-quality point pairs for accurate camera calibration in sports analytics?",
+    "gold_arxiv_ids": [
+      "2410.07401"
+    ],
+    "bucket": "cs.CV",
+    "primary_category": "cs.CV",
+    "year": 2024,
+    "title_overlap": 0.095,
+    "abstract_overlap": 0.857
+  },
+  {
+    "question": "How does Maximum Entropy Coding Quantization improve the performance of quantized neural networks?",
+    "gold_arxiv_ids": [
+      "2509.15514"
+    ],
+    "bucket": "cs.CV",
+    "primary_category": "cs.CV",
+    "year": 2025,
+    "title_overlap": 0.333,
+    "abstract_overlap": 0.583
+  },
+  {
+    "question": "How does TPGS improve the quality of panoramic 3D scene reconstruction by addressing the issues of distortion and discontinuity in equirectangular images?",
+    "gold_arxiv_ids": [
+      "2504.09062"
+    ],
+    "bucket": "cs.CV",
+    "primary_category": "cs.CV",
+    "year": 2025,
+    "title_overlap": 0.125,
+    "abstract_overlap": 0.562
+  }
+]

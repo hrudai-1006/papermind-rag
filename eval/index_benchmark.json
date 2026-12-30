@@ -1,0 +1,52 @@
+[
+  {
+    "index_type": "flat",
+    "disk_mb": 46.08,
+    "compression_ratio": 1.0,
+    "build_s": 0.01,
+    "recall@10_vs_flat": 1.0,
+    "p50_ms": 1.963,
+    "p95_ms": 2.429,
+    "p99_ms": 2.761
+  },
+  {
+    "index_type": "sq8",
+    "disk_mb": 11.52,
+    "compression_ratio": 4.0,
+    "build_s": 0.03,
+    "recall@10_vs_flat": 0.9905,
+    "p50_ms": 2.716,
+    "p95_ms": 2.89,
+    "p99_ms": 2.966
+  },
+  {
+    "index_type": "ivf_sq8",
+    "disk_mb": 12.16,
+    "compression_ratio": 3.79,
+    "build_s": 0.23,
+    "recall@10_vs_flat": 0.9425,
+    "p50_ms": 0.395,
+    "p95_ms": 0.485,
+    "p99_ms": 0.518
+  },
+  {
+    "index_type": "hnsw_sq8",
+    "disk_mb": 19.69,
+    "compression_ratio": 2.34,
+    "build_s": 10.22,
+    "recall@10_vs_flat": 0.9785,
+    "p50_ms": 0.151,
+    "p95_ms": 0.208,
+    "p99_ms": 0.239
+  },
+  {
+    "index_type": "ivf_pq",
+    "disk_mb": 2.47,
+    "compression_ratio": 18.67,
+    "build_s": 8.89,
+    "recall@10_vs_flat": 0.588,
+    "p50_ms": 0.105,
+    "p95_ms": 0.118,
+    "p99_ms": 0.132
+  }
+]

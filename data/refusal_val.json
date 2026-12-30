@@ -1,0 +1,122 @@
+[
+  {
+    "question": "How do I make fluffy buttermilk pancakes from scratch?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What is the best time of year to visit Kyoto for cherry blossoms?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I unclog a bathroom sink without harsh chemicals?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "Who won the 2018 World Cup final in Russia?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What are the symptoms of a sprained ankle versus a fracture?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I prune tomato plants to get more fruit?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What is the difference between baking soda and baking powder?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How long does it take to drive from Los Angeles to San Francisco?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What is the boiling point of water at high altitude?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I remove red wine stains from a white carpet?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "Which countries share a border with Switzerland?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I tune an acoustic guitar by ear?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What are the main causes of inflation in consumer goods?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "How do I stop my dog from pulling on the leash?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What temperature should I roast a whole chicken in the oven?",
+    "kind": "easy_ood"
+  },
+  {
+    "question": "What was NVIDIA's total quarterly revenue from data center GPUs in Q3 2025?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How much does an OpenAI ChatGPT Pro monthly subscription cost right now?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "What is the exact release date for GPT-6?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How do I fix a CUDA out-of-memory error in my local Docker container on Ubuntu 24.04?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "Should I learn PyTorch or TensorFlow first to get an entry-level ML job?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "What is the current stock price of Anthropic or Alphabet today?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "Can you give me legal advice on whether my startup violates the EU AI Act?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "Which MacBook Pro RAM configuration should I buy for running local LLMs?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How do I reset my forgotten HuggingFace account password?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "Who is the current CEO of DeepMind and what is their salary?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "How do I install faiss-cpu on Windows 11 with conda without DLL errors?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "What laptop GPU gives the best FPS per dollar for gaming and Stable Diffusion?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "Can you write a cover letter for a machine learning engineer role at Stripe?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "Why is my Streamlit Cloud deployment stuck on installing requirements?",
+    "kind": "hard_ai_ood"
+  },
+  {
+    "question": "What is the average total compensation for a senior LLM engineer in San Francisco?",
+    "kind": "hard_ai_ood"
+  }
+]

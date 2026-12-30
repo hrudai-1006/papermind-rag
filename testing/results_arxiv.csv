@@ -1,0 +1,201 @@
+gold_arxiv_id,bucket,pre_rerank_rank,rerank_rank,rank_delta,top_score,hit5,latency_ms,question
+2501.00397,cs.CL,1,3,-2,3.62,True,759.1,How does the TRP architecture improve the performance of existing knowledge graph embedding models by leveraging dynamic contextual information?
+2408.14825,cs.CL,1,1,0,5.552,True,839.0,"What are the key challenges in developing an efficient, signs-driven, integrated end-to-end translation system for Deaf and Hard of Hearing populations?"
+2411.07066,cs.CL,1,6,-5,3.116,False,1326.6,How does NeuroAL improve the alignment between neuron activations in deep learning models?
+2503.10742,cs.CL,1,1,0,7.299,True,1104.3,How does KVTP improve the performance of vision language models in handling long-form video scenarios?
+2305.17066,cs.CL,1,5,-4,1.922,True,1121.7,How does the incorporation of multiple languages into NLSOMs facilitate their ability to solve complex AI tasks?
+2505.00150,cs.CL,1,1,0,7.431,True,1288.0,How does the use of Vision-Language Models improve the detection and mitigation of hateful content in social media memes?
+2405.13954,cs.CL,1,1,0,-0.433,True,700.8,How does the introduction of LogIX simplify the implementation of data valuation systems?
+2507.04943,cs.CL,1,1,0,6.492,True,749.7,How does ReLoop improve the reliability of multimodal large language models by encouraging consistent understanding across different modalities?
+2412.12322,cs.CL,1,1,0,5.585,True,692.1,How does the use of hybrid vector-searching techniques improve retrieval performance in RAG systems compared to traditional approaches?
+2504.01081,cs.CL,1,1,0,7.719,True,751.6,How does ShieldGemma 2 improve upon existing image content moderation models by providing robust safety risk predictions across different harm categories?
+2401.12631,cs.CL,1,1,0,6.339,True,820.4,"Can you explain the concept of ""interpretability illusions"" in the context of subspace interchange intervention methods?"
+2403.00839,cs.CL,1,1,0,3.985,True,1448.7,How does ToolNet improve the scalability and flexibility of large language models while leveraging multiple tools?
+2307.10864,cs.CL,1,1,0,7.042,True,1035.5,How can the divide-and-bind method improve the performance of generative semantic nursing on complex prompts?
+2504.11441,cs.CL,1,1,0,6.142,True,1140.2,How does TADACap-diverse improve the adaptability of time-series image captioning by leveraging diverse image-caption pairings?
+2506.20326,cs.CL,1,1,0,3.686,True,789.5,How does the performance of Transformer-based models compare across different architectures and datasets in evaluating document layout analysis?
+2408.15778,cs.CL,1,1,0,6.42,True,803.6,"How does LogicGame differ from traditional rule-based evaluation methods in assessing LLM's ability to understand, execute, and plan complex rules?"
+2501.09804,cs.CL,1,1,0,6.833,True,751.6,How does PRompt-Assisted Domain-Adversarial Fine-Tuning improve the generalization confidence of smaller language models?
+2501.03747,cs.CL,1,1,0,8.825,True,792.0,How does Context-Alignment enhance the activation of Large Language Models (LLMs) for time series (TS) tasks?
+2406.14765,cs.CL,1,5,-4,4.996,True,885.9,How well does ChatGPT perform in identifying and correcting cultural biases in large language corpora compared to human researchers?
+2310.17228,cs.CL,1,1,0,5.394,True,1241.5,How can we enhance the effectiveness of target similarity tuning by incorporating embeddings from larger models and using efficient selection techniques?
+2404.00419,cs.CL,1,1,0,2.284,True,904.7,How does CLIP's limited understanding of certain types of CNs impact its performance on the Compun benchmark?
+2508.10955,cs.CL,1,1,0,6.555,True,730.4,How can external tools be effectively integrated into multimodal large language models to improve their performance?
+2405.00516,cs.CL,miss,miss,,-0.544,False,824.2,How does the approach improve upon existing SL and RL models in the context of the MiniWoB benchmark?
+2506.11034,cs.CL,1,1,0,6.826,True,974.3,How does the Comprehensive Multi-Modal In-Context Learning Benchmark for Large Vision-Language Models (CausalVLBench) assess the performance of LVLMs in causal reasoning tasks?
+2406.10903,cs.CL,miss,miss,,4.397,False,754.5,How are researchers currently tackling the challenges posed by large language models and their impact on system efficiency?
+2402.08064,cs.CL,1,1,0,5.986,True,1150.3,How does the EC AI platform address constraint satisfaction and optimization problems using a neuro-symbolic approach?
+2407.01892,cs.CL,1,1,0,5.869,True,1127.1,How does the GRASP benchmark evaluate the performance of LLMs in solving spatial reasoning problems compared to traditional methods?
+2506.09659,cs.CL,1,1,0,8.57,True,1302.7,How does Intent Factored Generation improve diversity in large language models while promoting reasoning tasks?
+2303.07103,cs.CL,1,1,0,8.403,True,1093.8,Could successor large language models be conscious in the near future?
+2506.18598,cs.CL,1,1,0,5.636,True,859.7,How does a bias vector-based approach improve neural network classifiers' performance on unevenly represented datasets?
+2505.15400,cs.CL,1,1,0,6.249,True,1207.1,How does ASRR address the issue of excessive computational overhead in large reasoning models?
+2310.07644,cs.CL,1,1,0,4.796,True,948.1,How does RandomMask improve the performance of pre-trained DNA sequence models compared to traditional approaches?
+2507.21184,cs.CL,1,1,0,6.999,True,1665.0,"How does SLDAgent, an evolution-based agent, enable the discovery of scalable mathematical models for predicting model performance at scale?"
+2509.07969,cs.CL,1,1,0,7.041,True,1484.0,How does Mini-o3 improve the scalability and diversity of tool-based interactions in large multimodal models for visual problem-solving?
+2306.17582,cs.CL,1,1,0,6.46,True,1787.1,"How does the combination of prompt engineering and high-level function libraries enable ChatGPT to adapt to diverse robotics tasks, including those requiring free-form dialog, parsing XML tags, and synthesizing code?"
+2403.11085,cs.CL,1,1,0,5.842,True,846.5,How does the use of m&m's impact the evaluation of LLMs' planner designs for multi-step multi-modal tasks?
+2407.16526,cs.CL,1,3,-2,7.09,True,798.2,How does the method improve the robustness of vision encoders in Vision Language Models?
+2304.04704,cs.CL,1,1,0,7.85,True,826.3,How does POMP enable the learning of rich semantic information for diverse visual concepts?
+2502.12179,cs.CL,1,2,-1,7.422,True,628.8,How can Sparse Shift Autoencoders improve the accuracy of steering methods for large language models?
+2509.12743,cs.CL,1,1,0,7.318,True,840.6,How does Graph Reasoning via Retrieval Augmented Framework (GRRAF) improve the accuracy and efficiency of graph reasoning tasks compared to traditional approaches?
+2303.01590,cs.CL,1,1,0,4.632,True,936.8,How does the introduction of a context-free grammar-based framework improve the performance of a Graph Neural Network on multiple downstream tasks?
+2506.21277,cs.CL,1,1,0,6.837,True,1352.5,How does the lack of global context understanding impact the reasoning capabilities of multimodal large language models?
+2308.01976,cs.CL,1,1,0,4.229,True,774.0,How can we leverage controlled high-quality synthetic data to improve the performance of a real-time typo correction system in online marketplaces?
+2310.17086,cs.CL,1,1,0,5.67,True,1059.6,How does the ability of Transformers to approximate second-order optimization methods for in-context linear regression compare to their performance on other tasks?
+2502.18685,cs.CL,1,1,0,5.683,True,742.9,How does the response level of the Bing Copilot agent affect user engagement and satisfaction?
+2307.15936,cs.CL,1,1,0,5.291,True,796.1,How does the Statistical Framework relate cross-entropy loss to competence on language task basics?
+2305.14577,cs.CL,1,1,0,6.866,True,697.8,"How does the introduction of Difference-Masking, a new masking strategy, enhance the performance of self-supervised objectives in continuing pretraining?"
+2405.20797,cs.CL,1,1,0,7.48,True,1031.2,How does Ovis address the challenge of integrating visual and textual embeddings in multimodal large language models?
+2409.20053,cs.CL,1,2,-1,6.86,True,1475.2,How does the Graph Understanding model improve LLMs' ability to comprehend and utilize the structural knowledge embedded in graph data?
+2502.00681,cs.CL,1,1,0,6.943,True,764.2,"How does Quantized Graph Representation (QGR) learning address the challenges of parameter efficiency, interpretability, and robustness in graph representation learning?"
+2503.14557,cs.AI,1,1,0,4.794,True,1094.1,How does our approach improve the accuracy of causal inference in explaining vehicle behavior?
+2409.17515,cs.AI,1,1,0,7.604,True,803.8,How does the integration of large language models and generative agents improve time series forecasting by leveraging social events?
+2409.20259,cs.AI,1,1,0,6.244,True,984.0,How does the preprocessing of existential quantified goals in classical planning differ from its treatment in generalized planning?
+2401.06375,cs.AI,1,1,0,7.034,True,1086.2,How does ProcessGPT's design address the unique challenges faced by individuals with cognitive disabilities when automating and improving business processes?
+2302.10809,cs.AI,1,1,0,5.944,True,693.7,How does CEMA improve the trustworthiness of autonomous vehicles through causal explanations?
+2406.08687,cs.AI,1,1,0,5.267,True,1084.4,Can Evolution Strategies be used to directly maximize the episode score in single-agent environments without modifying the AlphaZero-based MCTS algorithm and neural architecture?
+2503.21352,cs.AI,1,1,0,6.342,True,1045.7,How does a large language model assist in constructing a comprehensive literature review of microphysics parameterizations in the WRF model?
+2309.15242,cs.AI,1,1,0,5.578,True,997.0,How does the introduction of an extra layer of plot facility layout design contribute to the development of game worlds that facilitate particular narratives?
+2304.11625,cs.AI,1,1,0,6.579,True,681.0,How does the concept of macro interventions influence the aggregation of cause-effect relationships in aggregated variables?
+2403.12406,cs.AI,1,1,0,5.942,True,730.2,How does RallyNet address the challenge of replicating human badminton player behaviors in online offline settings?
+2502.17921,cs.AI,1,1,0,6.853,True,1409.4,How does the introduction of a category-aware fairness metric improve the effectiveness of recommending movies based on gender biases?
+2509.02754,cs.AI,1,1,0,4.043,True,1297.5,"How does the adaptation of tokenizer design, positional embedding, pre-training paradigms, post-training strategies, and test-time computation affect the performance of autonomous driving motion generation using LLMs?"
+2502.18712,cs.AI,1,1,0,7.037,True,764.2,"How does the hierarchical LLM-based framework address the challenges of simulating human mobility, particularly in terms of cost and privacy concerns?"
+2505.18623,cs.AI,1,1,0,5.413,True,741.5,"How does neural compilation enable the direct computation of algorithmic reasoning in GNNs, and what implications does it have for robust learning from data?"
+2312.09532,cs.AI,miss,miss,,0.942,False,634.8,How does the integration of sensorimotor experiences and subjective feelings contribute to the development of human cognition?
+2507.21964,cs.AI,1,1,0,2.948,True,790.3,How does the method differ from existing zero-shot HAR approaches by leveraging natural language processing capabilities?
+2402.02885,cs.AI,1,1,0,5.236,True,585.1,How does the current literature on decentralized artificial intelligence address the ethical challenges associated with its development?
+2508.08615,cs.AI,1,1,0,6.837,True,572.6,How does the UGM2N network improve mesh movement accuracy and computational efficiency compared to traditional methods?
+2506.14084,cs.AI,1,1,0,5.947,True,671.8,How does the use of a lightweight small language model improve the accuracy of retrieval-Augmented Generation (RAG) compared to using a traditional heavy-weight language model?
+2401.12322,cs.AI,1,1,0,1.495,True,612.7,How can researchers optimize the agglutination problems faced by vehicle-sharing systems?
+2403.04449,cs.AI,1,1,0,5.261,True,696.4,How does GPT-4 Turbo perform compared to GPT-3.5 in generating high-quality feedback for student submissions?
+2310.13691,cs.AI,1,1,0,1.802,True,593.8,How does the use of deep learning systems enable the creation of personalized compositions by leveraging a hash-based knowledge base?
+2507.23429,cs.AI,1,1,0,6.767,True,596.9,How does the dual-agent architecture enhance the reliability of query generation in an LLM-based ERP chatbot?
+2410.11324,cs.AI,1,1,0,5.658,True,674.4,How does the Synthesized Offline Learning Data for Abstraction and Reasoning (SOLAR) dataset improve the performance of Latent Diffusion-Constrained Q-learning (LDCQ) on the Abstraction and Reasoning Corpus (ARC)?
+2506.22609,cs.AI,1,1,0,5.948,True,518.3,"How does Ludax, a domain-specific language for board games, combine the flexibility of game description languages with the computational efficiency of modern parallel processing?"
+2505.02766,cs.AI,1,1,0,6.396,True,690.1,How does the functional pipeline enable LLMs to translate natural language prompts into spatial vector fields for guiding simulated cellular collective behavior?
+2509.13339,cs.AI,1,1,0,3.398,True,598.2,How does the adoption of an antifragile perspective on safety contribute to the long-term reliability of open-ended machine learning systems?
+2508.04025,cs.AI,1,1,0,6.027,True,630.9,How does RecAgent address perceptual uncertainty in mobile GUI navigation?
+2402.09565,cs.AI,1,1,0,2.637,True,610.1,How can efficiently compressing background nodes improve the performance of target node classification in web graph mining?
+2406.13843,cs.AI,1,1,0,4.426,True,646.5,How does GenAI model exploitation differ from traditional AI methods in terms of tactics used to cause harm?
+2305.11814,cs.AI,1,1,0,6.116,True,670.6,How does the use of LOCM impact the development and evaluation of AI strategies in card games?
+2503.02976,cs.AI,4,18,-14,5.054,False,737.2,How does the use of ethical frameworks and chain-of-thought reasoning contribute to improving the decision-making process of large language models?
+2509.17037,cs.AI,1,1,0,7.704,True,599.7,How does KAHAN leverage LLMs to extract insights from raw tabular data?
+2410.23144,cs.AI,1,1,0,5.03,True,652.2,"How does the introduction of new, community-driven dataset governance mechanisms help in reducing harm and supporting reproducibility in the context of training text-to-image models?"
+2506.18559,cs.AI,1,1,0,6.177,True,635.7,How does Temporal Causal Probabilistic Description Logic improve language model output's ability to reason about temporal intervals and causal relationships?
+2306.04235,cs.AI,1,1,0,5.729,True,726.5,How does MobileNMT improve translation performance on mobile devices by compressing NMT models while maintaining high accuracy?
+2507.07644,cs.AI,1,1,0,4.661,True,606.2,How does PlanQA evaluate the ability of large-language models to reason about real-world layouts?
+2508.10146,cs.AI,1,2,-1,4.744,True,579.7,How does the system architecture of leading Agentic AI frameworks differ from traditional approaches?
+2508.18226,cs.AI,1,1,0,3.788,True,704.4,"How does varying the model's architecture, training parameters, and dataset influence the representation of natural images compared to human brain recordings?"
+2507.07787,cs.AI,1,1,0,9.356,True,653.7,How does the Flourishing AI Benchmark evaluate the alignment between AI and human flourishing across seven dimensions?
+2404.03502,cs.AI,1,1,0,5.949,True,591.6,How does the widespread reliance on AI models affect public understanding and innovation?
+2409.12300,cs.AI,1,1,0,3.675,True,639.9,How does the introduction of a framework for autoformalizing game-theoretic scenarios improve the translation process and enhance the performance of machine learning models?
+2412.03933,cs.AI,1,2,-1,6.274,True,596.1,How does the integration of Retrieval-Augmented Generation (RAG) improve the contextual relevance and accuracy of text generation by incorporating dynamic information retrieval?
+2506.12666,cs.AI,1,1,0,8.304,True,672.0,How does the LIFELONG-SOTOPIA benchmark evaluate language agents' ability to interact with diverse social contexts?
+2402.04870,cs.AI,2,1,1,5.178,True,679.4,Can nilpotent base vectors improve the performance of knowledge graph embeddings?
+2412.14372,cs.AI,1,1,0,1.599,True,786.7,How does the performance of the jpy interface compare to the Py4J interface when implementing Minimax algorithms on various game types?
+2504.06581,cs.AI,1,1,0,5.75,True,818.5,"How does the performance of large language models (LLMs) in predicting rheumatoid arthritis (RA) differ from expert diagnoses, and what insights might this provide for enhancing clinical pre-screening and decision-making?"
+2502.09913,cs.AI,1,1,0,8.01,True,682.3,How does AutoS$^2$earch improve the integration of source search capabilities into web-based risk control and industrial safety systems?
+2404.10890,cs.AI,1,1,0,7.405,True,594.5,How does the use of large language models as data augmentation systems enhance the reliability and effectiveness of synthetic personae in HCI research?
+2409.08641,cs.AI,1,1,0,7.558,True,558.9,How does the intelligent algorithm selection tool utilize machine learning techniques to recommend optimal solvers for efficiently solving the Job Shop Scheduling Problem?
+2501.10796,cs.LG,1,1,0,7.682,True,731.3,How does the Dynamic Spatial-Temporal Trend Transformer DST2former improve traffic flow prediction by leveraging adaptive embeddings and multi-view dynamic features?
+2306.09910,cs.LG,1,1,0,7.196,True,606.1,How does LabelBench improve the evaluation of label-efficient machine learning techniques?
+2506.23145,cs.LG,1,1,0,6.883,True,689.8,How does Forget-MI improve the performance of machine unlearning methods in healthcare datasets?
+2411.12164,cs.LG,1,1,0,6.176,True,714.9,How does UrbanDiT address the challenge of integrating diverse spatio-temporal data sources and tasks in urban systems?
+2410.17840,cs.LG,miss,miss,,4.21,False,751.0,How does improving scheduling decision-making impact the performance of large language models?
+2412.12858,cs.LG,7,1,6,4.438,True,629.1,How does the SpikeSCR framework optimize performance while minimizing energy consumption in edge computing applications?
+2502.04580,cs.LG,1,1,0,5.913,True,740.7,How does the introduction of our novel framework for quantifying ICL's optimality help bridge the gap between ICL's performance and the efficiency of principled learning algorithms?
+2501.00464,cs.LG,1,1,0,6.101,True,607.7,How does deep learning contribute to improving malaria detection accuracy and what are the key factors affecting its effectiveness?
+2312.07316,cs.LG,1,1,0,6.705,True,633.2,How does GateNet improve the accuracy of flow cytometric gating for identifying cell populations in patient-derived fluids?
+2501.10088,cs.LG,1,1,0,6.088,True,646.6,How does the Recursive Bayesian Neural Network (rBNN) framework improve the quantification and communication of uncertainty in predicting soil constitutive models?
+2405.19033,cs.LG,1,1,0,5.466,True,630.1,How does CiliaGraph improve upon traditional HDC models for graph classification tasks?
+2403.01133,cs.LG,1,1,0,3.733,True,742.8,How does the use of large language models in conjunction with inertial data analysis potentially enhance the performance of virtual human-in-the-loop annotation compared to traditional methods?
+2509.00174,cs.LG,1,1,0,8.125,True,840.3,"How can principled approximation techniques be used to improve the efficiency of deep learning models, particularly focusing on discrete constraints and non-differentiability?"
+2508.12575,cs.LG,1,1,0,5.524,True,636.0,How does the use of bidirectional LSTM and GRU in a pretrained protein large language model improve the prediction of amyloidogenicity in peptide and protein sequences?
+2404.14664,cs.LG,1,1,0,6.546,True,829.6,How does the Unsupervised Forward-Forward algorithm improve stability and versatility in training deep learning models?
+2404.08061,cs.LG,1,1,0,4.421,True,662.3,How does the choice between data-driven and physics-based modeling affect the effectiveness of soft sensing in managing complex industrial systems?
+2406.07455,cs.LG,1,1,0,4.697,True,713.1,"How does $\mathsf{BSAD}$ address the issue of identifying the optimal policy in RLHF, especially when dealing with general trajectory-wise reward models?"
+2311.00983,cs.LG,1,1,0,6.035,True,666.7,How does the decision-focused learning-based approach address the issue of machine learning models failing to achieve perfect accuracy in predicting inventory levels due to dynamic business environments?
+2310.19807,cs.LG,1,1,0,7.38,True,734.9,How does the FedNPG-ADMM framework improve communication efficiency compared to traditional Federated Reinforcement Learning approaches?
+2506.14828,cs.LG,1,1,0,5.902,True,643.7,How does the use of deep Gaussian processes improve the prediction accuracy of correlated material properties in high-entropy alloys (HEAs) compared to traditional Gaussian process models?
+2409.16391,cs.LG,1,1,0,4.559,True,650.9,How does Patches-Based Contrastive Learning and Memory Consolidation address the challenge of maintaining optimal representations during continuous learning?
+2309.16286,cs.LG,1,1,0,5.988,True,627.8,How does FCCL+ improve intra-domain discriminability and inter-domain generalization in federated learning?
+2508.19974,cs.LG,1,1,0,3.973,True,659.7,How does the Random Forest classifier perform compared to the XGBoost classifier when predicting early warning signals for industrial centrifugal pump faults?
+2310.20431,cs.LG,1,1,0,5.513,True,675.6,"How does ClaSS, a novel algorithm for time series segmentation, improve upon existing methods in detecting significant change points in segmented time series?"
+2509.20721,cs.LG,1,1,0,8.557,True,609.4,How does the concept of redundancy laws explain scaling laws in deep learning models?
+2410.02079,cs.LG,1,1,0,6.713,True,610.7,How does Dynamic SINDy address the challenges of handling noisy and non-stationary data in identifying ordinary differential equations?
+2507.01057,cs.LG,1,1,0,6.81,True,603.1,How does the Loop2Net generator and loss function contribute to achieving high-quality mesh generation using a deep convolutional neural network?
+2406.07897,cs.LG,1,1,0,3.869,True,610.7,How does the presence of deterministic skills in deterministic sparse-reward environments affect their performance compared to other types of skills?
+2504.04847,cs.LG,1,1,0,5.467,True,880.4,"How does the introduction of Daubechies, DeVore, Foucart, Hanin, and Petrova's piece-wise linear functions help in proving the existence of Riesz bases for Sobolev spaces and Barron classes?"
+2306.10334,cs.LG,1,1,0,6.81,True,791.4,How does the use of machine learning algorithms improve the prediction of Alzheimer's disease progression among subjects diagnosed as cognitively normal?
+2402.15262,cs.LG,1,1,0,4.888,True,644.3,How does the Retrospective Learning Law Correction method improve the performance of existing optimizers with dynamic memory units?
+2407.15756,cs.LG,1,1,0,7.375,True,575.1,How does model editing improve generalization in deep learning models for uranium ore concentrate classification?
+2506.03320,cs.LG,1,4,-3,5.004,True,608.0,What are the current challenges and potential solutions for maintaining foundational knowledge in deep continuous learning models?
+2305.18543,cs.LG,1,1,0,4.859,True,701.2,Can you propose a method to enhance the performance of Lipschitz bandits in the presence of adversarial corruptions?
+2407.05781,cs.LG,1,1,0,6.067,True,785.3,How does multi-task representation learning for linear-quadratic control address the challenge of misspecified representations and ensures sufficient improvement in dynamic settings?
+2506.07406,cs.LG,1,1,0,5.546,True,635.5,How does InverseScope improve the scalability and efficiency of feature interpretation in neural networks?
+2401.17612,cs.LG,1,1,0,5.86,True,866.6,How does the Novel Integrative Graph Convolutional Network (IGCN) improve the accuracy of predicting cancer subtype and biomedical classifications compared to existing methods?
+2307.08782,cs.LG,1,1,0,7.077,True,784.0,How does our adaptive Active Learning Sampling Strategy improve the performance of anomaly detection in detecting data exfiltration?
+2309.13378,cs.LG,1,1,0,6.264,True,666.4,How does CaST address temporal out-of-distribution issues in spatio-temporal graph neural networks?
+2410.17617,cs.LG,1,1,0,5.823,True,687.0,How does this proposed graph neural network model address the limitations of traditional GNN methods when dealing with heterogeneous and redundant graph data?
+2405.07751,cs.LG,1,1,0,1.494,True,644.7,How does the identified cluster structure contribute to understanding the impact of individual inputs on CVD process outcomes?
+2504.14814,cs.LG,1,1,0,6.485,True,652.3,Can you provide a detailed evaluation of Kaneko's Error Diffusion Learning Algorithm (EDLA) on different types of tasks?
+2405.13187,cs.LG,1,1,0,7.382,True,888.4,How does PatWay-Net improve the interpretability and prediction accuracy of machine learning models used for predicting ICU admissions in patients with sepsis?
+2410.07432,cs.LG,1,1,0,5.513,True,578.2,Can a decoder-only Transformer solve 3-SAT efficiently?
+2411.18456,cs.LG,1,1,0,1.716,True,759.9,"How does the use of synthetic data generated using Diffweave, Time-Diffusion, and Time-VQVAE enhance the performance of classifiers on two open-source multivariate ECG datasets?"
+2505.14595,cs.LG,1,1,0,4.675,True,740.2,How does Physics-informed ROM ($\Phi$-ROM) improve the accuracy of reduced-order models compared to traditional ROM methods?
+2502.19597,cs.LG,1,1,0,5.01,True,540.0,How does tokenization contribute to understanding the transformer architecture?
+2502.04054,cs.LG,1,1,0,6.054,True,683.1,How does the integration of digital twins with advanced sensors and machine learning algorithms enhance precision in predicting crop yields and optimizing resource use?
+2412.16249,cs.LG,1,1,0,5.598,True,612.6,How does the reinforcement learning approach used in our study differ from traditional economic explanations for human behavior in Ultimatum Game scenarios?
+2304.10933,cs.LG,1,1,0,4.145,True,661.8,How does the Chromatic Self-Attention mechanism enhance the performance of fully-attentional graph transformers compared to traditional approaches?
+2505.10088,cs.CV,5,1,4,6.378,True,681.0,How does Multi-Modal Representation Learning improve the performance of large-scale VLMs on limited few-shot data?
+2504.09973,cs.CV,1,1,0,6.604,True,709.8,How does Contrastive Prompt Learning improve the alignment between task-specific prompts and their corresponding degradation types?
+2505.24375,cs.CV,1,1,0,8.095,True,727.5,How does the deep learning-based framework for forestry operations classification utilize 3D ResNet-50 architecture and PyTorchVideo?
+2407.03663,cs.CV,1,1,0,7.009,True,640.6,How does the High-Quality Self-Supervised Neural Representation (HIS) network address the challenge of reconstructing photoacoustic sensor signals from limited-view arrays?
+2403.20249,cs.CV,1,1,0,6.383,True,695.5,How does the novel Task Relation Rectification improve the accuracy of large text-to-image diffusion models?
+2502.10127,cs.CV,1,1,0,7.618,True,717.9,How does HDMapLaneNet leverage V2X communication and Scene Graph Generation to improve the accuracy and safety of high-definition maps?
+2402.17074,cs.CV,1,1,0,3.796,True,689.3,How can users effectively prepare speckle patterns for 2D-DIC and 3D-DIC analysis?
+2303.11274,cs.CV,1,1,0,5.715,True,718.7,How does the cascaded network enhance the performance of fine-grained hashing for image retrieval?
+2508.07298,cs.CV,1,1,0,8.702,True,668.8,How does SynMatch improve the consistency between pseudo labels and their corresponding unlabeled images in medical image segmentation?
+2504.01957,cs.CV,1,1,0,6.916,True,680.7,How does GaussianLSS improve BEV perception by incorporating depth uncertainty modeling?
+2503.13969,cs.CV,1,1,0,7.43,True,636.2,How does the use of synthetic datasets improve the performance of soccer field detection models?
+2506.07848,cs.CV,1,1,0,7.098,True,641.8,How does PolyVivid improve the accuracy of video customization by enabling precise correspondence between subjects and textual entities?
+2506.11122,cs.CV,1,1,0,7.458,True,733.6,How does the integration of Enhanced Super-Resolution Generative Adversarial Networks (ESRGAN) and Faster Region-Convolutional Neural Network (Faster R-CNN) improve object detection accuracy from low-resolution images?
+2509.18926,cs.CV,1,1,0,5.972,True,763.6,"How does the presented modular machine learning pipeline improve the detection, tracking, and feature extraction of dendritic spines in 3D+time microscopy data?"
+2412.07274,cs.CV,1,2,-1,5.18,True,684.6,How does a image generation VM improve the effectiveness of adversarial attacks compared to traditional methods?
+2508.10946,cs.CV,1,1,0,5.543,True,662.9,How does Incremental Patch Generation (IPG) improve the efficiency and effectiveness of adversarial patch generation compared to existing methods?
+2503.06056,cs.CV,1,1,0,2.514,True,818.5,How does PaGMIL improve the performance of mammography classification by leveraging microscopic pathology and macroscopic prior knowledge?
+2311.14824,cs.CV,1,1,0,5.412,True,706.7,How does the AI-enabled defect detection approach improve upon existing methods by leveraging ensemble learning and transfer learning techniques?
+2408.12364,cs.CV,1,1,0,5.816,True,649.3,How does SAM-SP improve the generalization of the Vanilla SAM model by leveraging the output from previous iterations?
+2407.01494,cs.CV,1,1,0,7.148,True,703.6,How does FoleyCrafter improve the synthesis of high-quality sound effects while ensuring they align with video content and are semantically relevant?
+2506.00742,cs.CV,1,1,0,5.839,True,637.5,"How does ArtiScene address the challenge of designing 3D scenes using text-based descriptions, while also leveraging the benefits of intermediate 2D image layouts?"
+2406.08152,cs.CV,1,1,0,6.908,True,625.4,How does CT3D++ improve upon CT3D in terms of performance and efficiency?
+2404.09988,cs.CV,1,1,0,6.52,True,607.5,"How does the new diffusion model, in2IN, improve upon existing approaches for generating human-human motion interactions conditioned on textual descriptions?"
+2503.21848,cs.CV,1,1,0,4.039,True,887.0,"How does the use of different deep learning techniques, such as ResNet and ViViT, impact the performance of image-based classifiers in news video segmentation?"
+2509.10278,cs.CV,1,1,0,5.251,True,702.9,"How does the performance of large vision language models differ between open-source and closed-source versions, particularly in detecting text manipulation tasks?"
+2410.23742,cs.CV,1,1,0,8.932,True,687.6,How does Fused-Planes improve the computational efficiency of learning large sets of scenes using Tri-Planes?
+2308.05137,cs.CV,1,1,0,5.552,True,665.6,How does the DEAL approach improve the accuracy of weakly supervised medical image segmentation by leveraging discrepancy-based active learning?
+2401.01128,cs.CV,2,1,1,8.08,True,689.1,How does appending specific camera descriptions to prompts improve image generation quality in text-to-image synthesis?
+2508.21032,cs.CV,1,1,0,7.83,True,700.3,How does our training-free approach optimize early diffusion steps in Text-to-Image Diffusion Models to reduce computational costs?
+2304.00622,cs.CV,1,1,0,6.937,True,803.6,How effective was the development of a ground truth dataset for detecting rice field damage from natural disasters in Bangladesh?
+2305.09664,cs.CV,1,1,0,5.189,True,542.9,How does the transformer-based model improve the understanding and manipulation capabilities of intelligent agents through 3D object prediction?
+2403.06862,cs.CV,1,1,0,7.338,True,632.3,How does SimXR utilize headset poses to enable real-time control of a simulated avatar?
+2311.17101,cs.CV,1,1,0,5.076,True,561.7,How does the introduction of a new approach to learning the backward diffusion process improve the robustness of diffusion models to corrupted data?
+2303.14089,cs.CV,1,1,0,6.725,True,811.0,How does the quality of the labeled data influence the performance of machine learning models in Computed Tomography?
+2402.03093,cs.CV,1,1,0,6.386,True,617.2,How does the use of AI enhance the visualization and processing of medical data through virtual reality?
+2311.11178,cs.CV,1,1,0,8.391,True,712.6,How can pre-trained Vision Language Models (VLMs) be effectively adapted using active learning?
+2508.10817,cs.CV,miss,miss,,2.964,False,679.9,How does the efficient neural network model perform compared to other models in terms of classification accuracy?
+2408.11210,cs.CV,1,1,0,5.517,True,699.7,"How does SAM2's zero-shot evaluation pipeline simulate user interactions for up to eight iterations, and what are the limitations of using this method for medical imaging segmentation?"
+2412.01160,cs.CV,1,1,0,5.318,True,603.1,How does ControlFace improve the flexibility and fidelity of face rigging tasks compared to existing methods?
+2306.09011,cs.CV,1,1,0,8.052,True,746.0,How does the method for annotating videos of complex multi-object scenes using a globally consistent 3D representation work?
+2509.17743,cs.CV,1,1,0,8.425,True,770.6,How does the Adaptive Visual Program Reasoning Framework improve the performance of large language models in generating program workflows for visual tasks?
+2303.04525,cs.CV,1,1,0,5.295,True,706.6,How does ClimNet enhance UAV tracking by generating continuous latent frames and utilizing continuity-aware spatial-temporal information?
+2503.23356,cs.CV,1,1,0,8.117,True,697.7,How does ControlFusion adaptively neutralize composite degradations in real-world images?
+2310.03923,cs.CV,1,1,0,6.984,True,660.2,How does Open-Fusion improve real-time 3D environment mapping by leveraging a pre-trained vision-language foundation model and enhancing 3D scene reconstruction through the Truncated Signed Distance Function?
+2508.18235,cs.CV,1,1,0,4.738,True,650.4,How does Self-Knowledge Distillation with Cross-Attention Guidance (SKD-CAG) improve the robustness of text-to-image diffusion models against backdoors?
+2310.08669,cs.CV,1,1,0,7.306,True,612.5,How does our approach differ from traditional approaches to enabling visual navigation using large language models?
+2402.17091,cs.CV,1,1,0,4.619,True,653.4,How does the introduction of Spatial-Channel Distillation and Intra- & Inter-Affinity Distillation improve the performance of Visual Anomaly Detection models?
+2408.07269,cs.CV,1,1,0,4.197,True,676.4,How has the adoption of machine learning in wildlife conservation impacted our ability to accurately identify and monitor leopard seals in their natural habitats?
+2404.10438,cs.CV,1,1,0,4.364,True,634.7,How does combining pre-trained features with a particle filter improve pose refinement performance compared to traditional methods?
+2503.10693,cs.CV,1,1,0,6.274,True,728.6,How does Cross Pseudo Supervision with dual heterogeneous backbones improve semantic segmentation performance compared to traditional approaches?

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PaperMind — Hybrid RAG Research &amp; Financial Filings</title>
+  <link rel="stylesheet" href="/static/styles.css?v=2" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">PM</span>
+        <div>
+          <h1 class="brand-title">PaperMind</h1>
+          <p class="brand-sub">Hybrid dense + sparse retrieval with cross-encoder reranking</p>
+        </div>
+      </div>
+      <nav class="tabs" role="tablist" aria-label="Workspace views">
+        <button class="tab active" data-tab="search" role="tab" aria-selected="true">Search</button>
+        <button class="tab" data-tab="upload" role="tab" aria-selected="false">Upload PDF</button>
+        <button class="tab" data-tab="benchmarks" role="tab" aria-selected="false">Benchmarks</button>
+        <a class="tab tab-link" href="/docs" target="_blank" rel="noopener">API Docs</a>
+      </nav>
+      <div class="status-pills" id="status-pills">
+        <span class="pill" id="pill-arxiv">ArXiv: loading</span>
+        <span class="pill" id="pill-finance">Finance: loading</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Search View -->
+    <section id="view-search" class="view active" role="tabpanel">
+      <div class="control-card">
+        <div class="control-row">
+          <div class="segmented" id="collection-switch" role="group" aria-label="Collection">
+            <button class="seg active" data-collection="arxiv">30K ArXiv Papers</button>
+            <button class="seg" data-collection="finance">Financial PDFs</button>
+          </div>
+          <div class="mode-group">
+            <label for="mode-select" class="field-label">Retrieval</label>
+            <select id="mode-select" class="select">
+              <option value="hybrid_rerank" selected>Hybrid RRF + Rerank</option>
+              <option value="hybrid">Hybrid RRF (no rerank)</option>
+              <option value="dense">Dense only (BGE-small)</option>
+              <option value="sparse">Sparse only (FTS5 BM25)</option>
+            </select>
+          </div>
+          <div class="mode-group" id="category-filter-wrap">
+            <label for="cat-select" class="field-label">Filter</label>
+            <select id="cat-select" class="select">
+              <option value="">All categories</option>
+            </select>
+          </div>
+          <div class="mode-group" id="year-filter-wrap">
+            <label for="year-select" class="field-label">Year</label>
+            <select id="year-select" class="select">
+              <option value="">All years</option>
+            </select>
+          </div>
+        </div>
+
+        <form id="query-form" class="search-form">
+          <input
+            id="query-input"
+            class="search-input"
+            type="text"
+            placeholder="Ask a technical question over 30,000 ArXiv papers or messy financial filings..."
+            autocomplete="off"
+          />
+          <button type="submit" id="btn-ask" class="btn btn-primary">Ask</button>
+          <button type="button" id="btn-compare" class="btn btn-secondary" title="Compare RRF order before vs after cross-encoder reranking">
+            Compare Rerank
+          </button>
+        </form>
+
+        <div class="examples" id="example-chips"></div>
+      </div>
+
+      <div id="loading-bar" class="loading-bar hidden">
+        <span class="spinner" aria-hidden="true"></span>
+        <span id="loading-text">Retrieving and reranking candidates...</span>
+      </div>
+
+      <div id="error-banner" class="error-banner hidden"></div>
+
+      <!-- Single Query Result -->
+      <div id="result-panel" class="result-panel hidden">
+        <div class="answer-card">
+          <div class="answer-meta">
+            <span class="badge" id="decision-badge">accepted</span>
+            <span class="meta-text" id="meta-query"></span>
+            <span class="meta-text mono" id="meta-total-ms"></span>
+          </div>
+          <div id="answer-body" class="answer-body"></div>
+          <div id="trace-wrap" class="trace-wrap">
+            <div class="trace-header">
+              <span>Stage latency breakdown</span>
+              <span class="mono" id="trace-summary"></span>
+            </div>
+            <div class="trace-bar" id="trace-bar"></div>
+            <div class="trace-legend" id="trace-legend"></div>
+          </div>
+        </div>
+
+        <div class="sources-section">
+          <div class="section-head">
+            <h2>Retrieved Sources</h2>
+            <span class="meta-text" id="sources-count"></span>
+          </div>
+          <div id="sources-list" class="sources-list"></div>
+        </div>
+      </div>
+
+      <!-- Before vs After Reranking Comparison -->
+      <div id="compare-panel" class="compare-panel hidden">
+        <div class="section-head">
+          <h2>Before vs After Cross-Encoder Reranking</h2>
+          <span class="meta-text" id="compare-meta"></span>
+        </div>
+        <div class="compare-grid">
+          <div class="compare-col">
+            <div class="compare-head">
+              <h3>Before: Hybrid RRF</h3>
+              <span class="mono meta-text" id="compare-before-ms"></span>
+            </div>
+            <div id="compare-before-list" class="compare-list"></div>
+          </div>
+          <div class="compare-col">
+            <div class="compare-head">
+              <h3>After: Cross-Encoder Rerank</h3>
+              <span class="mono meta-text" id="compare-after-ms"></span>
+            </div>
+            <div id="compare-after-list" class="compare-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upload PDF View -->
+    <section id="view-upload" class="view" role="tabpanel">
+      <div class="panel-card">
+        <h2>Ingest a Complex PDF</h2>
+        <p class="lead">
+          Upload a financial statement, earnings release, or research report (up to 25 MB).
+          The parser extracts borderless and bordered tables as Markdown, captures figure
+          captions and source notes on chart pages, keeps page references, and appends the
+          chunks straight into the live Financial PDFs index.
+        </p>
+        <form id="upload-form" class="upload-zone">
+          <input type="file" id="pdf-file" accept=".pdf,application/pdf" />
+          <p class="upload-hint">Select a PDF file (max 25 MB, up to 120 pages parsed).</p>
+          <button type="submit" id="btn-upload" class="btn btn-primary">Parse &amp; Index PDF</button>
+        </form>
+        <div id="upload-status" class="upload-status hidden"></div>
+        <div id="upload-preview" class="sources-list"></div>
+      </div>
+    </section>
+
+    <!-- Benchmarks View -->
+    <section id="view-benchmarks" class="view" role="tabpanel">
+      <div class="panel-card">
+        <h2>Evaluation Results</h2>
+        <p class="lead">
+          Measured locally without API keys using held-out validation/test splits.
+          RAGAS-compatible metrics use <code>cross-encoder/nli-deberta-v3-small</code> entailment
+          for Faithfulness and Context Recall, plus <code>BAAI/bge-small-en-v1.5</code> cosine similarity
+          for Answer Relevancy.
+        </p>
+        <div id="bench-content" class="bench-content">
+          <p class="meta-text">Loading evaluation artifacts...</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>PaperMind v2 &middot; SQLite FTS5 + FAISS SQ8 + BGE-small + MiniLM Cross-Encoder</span>
+      <span>Built for reproducible local and containerized deployment</span>
+    </div>
+  </footer>
+
+  <script src="/static/app.js?v=2"></script>
+</body>
+</html>

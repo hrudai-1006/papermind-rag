@@ -1,0 +1,16 @@
+.git/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.streamlit/
+.DS_Store
+tests/
+testing/
+scripts/
+assets/
+data/financial_pdfs/
+index/papers.db
+scratch/
+*.npy

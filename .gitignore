@@ -2,6 +2,16 @@
 .env
 __pycache__/
 *.pyc
+*.pyo
+.pytest_cache/
 .streamlit/
 node_modules/
 .DS_Store
+
+# Raw rebuildable caches & uploads
+index/papers.db
+index/papers.db.gz
+data/uploads/
+data/financial_pdfs/
+*.npy
+*.tmp
