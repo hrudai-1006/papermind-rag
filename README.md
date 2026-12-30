@@ -106,7 +106,7 @@ pip install -r requirements.txt
 uvicorn api.main:app --host 127.0.0.1 --port 8000
 ```
 
-Open `http://127.0.0.1:8000` for the UI and `http://127.0.0.1:8000/docs` for OpenAPI docs. On first boot, `index/papers.db.gz` unpacks automatically to `index/papers.db`. No API key is required; the system runs out of the box with citation-linked extractive synthesis (keeping table rows intact with headers and units). Add `GROQ_API_KEY` or `HF_TOKEN` (or `OLLAMA_HOST`/`OLLAMA_MODEL`) in `.env` for generative streaming answers.
+Open `http://127.0.0.1:8000` for the UI and `http://127.0.0.1:8000/docs` for OpenAPI docs. On first boot, the split compressed database (`index/papers.db.gz.part00`–`part02`) reassembles and unpacks automatically to `index/papers.db`. No API key is required; the system runs out of the box with citation-linked extractive synthesis (keeping table rows intact with headers and units). Add `GROQ_API_KEY` or `HF_TOKEN` (or `OLLAMA_HOST`/`OLLAMA_MODEL`) in `.env` for generative streaming answers.
 
 ### Docker
 
