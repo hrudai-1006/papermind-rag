@@ -64,7 +64,7 @@ FINANCE_RESULTS_JSON = EVAL_DIR / "finance_results.json"
 
 # LLM providers (optional; zero-key extractive synthesis works out of the box)
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
-GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.1-8b-instant")
+GROQ_MODEL = os.getenv("GROQ_MODEL", "qwen/qwen3.8-27b")
 HF_TOKEN = os.getenv("HF_TOKEN", "")
 HF_MODEL = os.getenv("HF_MODEL", "mistralai/Mistral-7B-Instruct-v0.3")
 OLLAMA_HOST = os.getenv("OLLAMA_HOST", "")

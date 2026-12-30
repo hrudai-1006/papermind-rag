@@ -32,6 +32,10 @@ _SENT_SPLIT_RE = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9\(])")
 _WORD_RE = re.compile(r"[a-z0-9]{2,}")
 
 
+def _strip_think(text: str) -> str:
+    return re.sub(r"<think>.*?</think>", "", text or "", flags=re.DOTALL).strip()
+
+
 def extract_citations(text: str) -> list[str]:
     """Return unique cited arXiv IDs in order of appearance."""
     seen: set[str] = set()
@@ -290,7 +294,7 @@ class LLM:
                 temperature=0.0,
                 max_tokens=max_tokens,
             )
-            return (resp.choices[0].message.content or "").strip()
+            return _strip_think(resp.choices[0].message.content or "")
 
         if self.mode == "hf":
             import requests
